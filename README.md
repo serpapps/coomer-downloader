@@ -1,4 +1,4 @@
-# Coomer Downloader (Browser Extension)
+# Coomer Video Downloader (Browser Extension)
 
 > Save supported Coomer posts, videos, images, GIFs, and text into organized local folders.
 
@@ -12,7 +12,7 @@ Coomer Downloader is a browser extension built for users who want to save more t
 
 ## Links
 
-- :rocket: Get it here: [Coomer Downloader](https://serp.ly/coomer-downloader)
+- :rocket: Get it here: [Coomer Downloader](https://serp.ly/coomer-downloader?via=github)
 - :new: Latest release: [GitHub Releases](https://github.com/serpapps/coomer-downloader/releases/latest)
 - :question: Help center: [SERP Help](https://help.serp.co/en/)
 - :beetle: Report bugs: [GitHub Issues](https://github.com/serpapps/coomer-downloader/issues)
@@ -121,7 +121,7 @@ The extension only works on content you can already open in your active browser 
 - No credit card required for the trial
 - Unlimited downloads are available with a paid license
 
-Start here: [https://serp.ly/coomer-downloader](https://serp.ly/coomer-downloader)
+Start here: [https://serp.ly/coomer-downloader?via=github](https://serp.ly/coomer-downloader?via=github)
 
 ## Installation Instructions
 
