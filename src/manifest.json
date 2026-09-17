@@ -1,0 +1,61 @@
+{
+  "manifest_version": 3,
+  "name": "Downloader for Coomer",
+  "version": "4.0.3",
+  "description": "Download Coomer videos, images, GIFs, and post text from visible posts.",
+  "permissions": [
+    "downloads",
+    "activeTab",
+    "storage",
+    "tabs",
+    "scripting",
+    "notifications"
+  ],
+  "host_permissions": [
+    "https://api.github.com/*",
+    "https://auth.serp.co/*",
+    "https://coomer.st/*",
+    "https://*.coomer.st/*",
+    "https://coomer.party/*",
+    "https://*.coomer.party/*",
+    "https://coomer.su/*",
+    "https://*.coomer.su/*"
+  ],
+  "background": {
+    "service_worker": "background-enhanced.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://coomer.st/*",
+        "https://*.coomer.st/*",
+        "https://coomer.party/*",
+        "https://*.coomer.party/*",
+        "https://coomer.su/*",
+        "https://*.coomer.su/*"
+      ],
+      "js": [
+        "serp-bundles/content-1.bundle.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_title": "Downloader for Coomer"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self';"
+  }
+}
